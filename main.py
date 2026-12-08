@@ -1,16 +1,19 @@
 #!/usr/bin/env python3
 """One sentence that makes a stranger smile.
 
-Writes one sentence (max 280 characters) meant to make a complete
-stranger smile to /output/entry.txt.
-Gate: UTF-8 text, 1-280 characters, not only whitespace.
+Writes a single original sentence (1-280 characters) meant to make a
+complete stranger smile to /output/entry.txt.
+
+Gate: UTF-8 text, exactly one sentence, 1-280 characters,
+no links, no wallet addresses.
 """
 
 import os
 
 ENTRY = (
-    "You have the look of someone whose dog brags about them at the park, "
-    "and having met you, I can confirm the dog is right."
+    "I don't know you, but I can tell your plants are thriving, "
+    "your playlists are suspiciously good, and today has absolutely "
+    "no choice but to be kind to you."
 )
 
 

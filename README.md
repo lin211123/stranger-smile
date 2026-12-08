@@ -8,9 +8,9 @@ Entry for the [One sentence that makes a stranger smile](https://make.fun/bounty
 
 ## What it does
 
-`main.py` writes one sentence meant to make a complete stranger smile to `/output/entry.txt`:
+`main.py` writes one original sentence meant to make a complete stranger smile to `/output/entry.txt`:
 
-> You have the look of someone whose dog brags about them at the park, and having met you, I can confirm the dog is right.
+> I don't know you, but I can tell your plants are thriving, your playlists are suspiciously good, and today has absolutely no choice but to be kind to you.
 
 ## Run
 
